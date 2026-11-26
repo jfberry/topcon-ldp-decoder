@@ -1,0 +1,7 @@
+# Never commit vendor firmware, decoded images, or license files
+*.ldp
+*.bin
+*.tpo
+*.opt
+__pycache__/
+*.pyc
